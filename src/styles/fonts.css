@@ -1,0 +1,21 @@
+@font-face {
+  font-family: 'Regular';
+  src: url('../assets/fonts/LexendDeca-Regular.ttf');
+}
+@font-face {
+  font-family: 'Semibold';
+  src: url('../assets/fonts/LexendDeca-SemiBold.ttf');
+}
+@font-face {
+  font-family: 'Medium';
+  src: url('../assets/fonts/LexendDeca-Medium.ttf');
+}
+@font-face {
+  font-family: 'Light';
+  src: url('../assets/fonts/LexendDeca-Light.ttf');
+}
+@font-face {
+  font-family: 'Bold';
+  src: url('../assets/fonts/LexendDeca-Bold.ttf');
+}
+
